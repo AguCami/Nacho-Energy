@@ -94,7 +94,7 @@
   let W, H, parts = [];
   const resize = () => { W = c.width = innerWidth * devicePixelRatio; H = c.height = innerHeight * devicePixelRatio; };
   resize(); addEventListener('resize', resize);
-  const colors = ['#c6ff00', '#00e5ff', '#ff2d75'];
+  const colors = ['#2ee6f2', '#6b5cff', '#f2b84b'];
   const spawn = (x, y, burst) => {
     for (let i = 0; i < (burst ? 26 : 1); i++) {
       const a = Math.random() * Math.PI * 2, s = (burst ? 2 + Math.random() * 6 : 0.3 + Math.random()) * devicePixelRatio;

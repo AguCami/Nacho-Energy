@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nacho Energy — Desatá tu energía</title>
   <meta name="description" content="Nacho Energy: la nueva bebida energética que enciende todo. Sabor brutal, energía real." />
-  <meta name="theme-color" content="#050507" />
+  <meta name="theme-color" content="#05060d" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <meta property="og:image" content="assets/poster.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -34,7 +36,7 @@
   <!-- HERO -->
   <section class="hero" id="top">
     <div class="hero-bg">
-      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="">
+      <video class="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/poster.jpg">
         <source src="assets/video.mp4" type="video/mp4" />
       </video>
       <div class="hero-fallback"></div>
@@ -58,18 +60,7 @@
 
     <!-- Lata 3D -->
     <div class="can-stage" aria-hidden="true">
-      <div class="can" id="can">
-        <div class="can-top"></div>
-        <div class="can-body">
-          <div class="can-label">
-            <img src="assets/logo.png" alt="" class="can-logo" onerror="this.hidden=true;this.nextElementSibling.hidden=false" />
-            <div class="can-word" hidden>NACHO<br /><span>ENERGY</span></div>
-            <div class="can-bolt">⚡</div>
-          </div>
-          <div class="can-shine"></div>
-        </div>
-        <div class="can-bottom"></div>
-      </div>
+      <img src="assets/logo.png" alt="" class="hero-logo" id="can" />
       <div class="can-glow"></div>
       <div class="ring r1"></div>
       <div class="ring r2"></div>
@@ -94,7 +85,7 @@
       <h2>MIRALO. <span class="accent">SENTILO.</span></h2>
     </div>
     <div class="video-frame reveal" id="videoFrame">
-      <video id="mainVideo" playsinline preload="metadata" controls>
+      <video id="mainVideo" playsinline preload="metadata" controls poster="assets/poster.jpg">
         <source src="assets/video.mp4" type="video/mp4" />
       </video>
       <div class="video-placeholder">
@@ -114,15 +105,15 @@
       <h2>TRES SABORES. <span class="accent">CERO PIEDAD.</span></h2>
     </div>
     <div class="flavor-grid">
-      <article class="flavor reveal tilt" style="--c1:#c6ff00;--c2:#00e5ff">
+      <article class="flavor reveal tilt" style="--c1:#2ee6f2;--c2:#f2b84b">
         <div class="flavor-glow"></div>
         <span class="flavor-num">01</span>
         <div class="flavor-orb">⚡</div>
         <h3>VOLTAJE ORIGINAL</h3>
         <p>El clásico que pega. Cítrico eléctrico con final helado.</p>
-        <ul class="tags"><li>Cítrico</li><li>160mg cafeína</li></ul>
+        <ul class="tags"><li>Turquesa eléctrico</li><li>160mg cafeína</li></ul>
       </article>
-      <article class="flavor reveal tilt" style="--c1:#ff2d75;--c2:#ff9100">
+      <article class="flavor reveal tilt" style="--c1:#f2b84b;--c2:#ff9100">
         <div class="flavor-glow"></div>
         <span class="flavor-num">02</span>
         <div class="flavor-orb">🔥</div>
@@ -130,10 +121,10 @@
         <p>Mango tropical con un golpe picante que te despierta el alma.</p>
         <ul class="tags"><li>Tropical</li><li>Edición fuego</li></ul>
       </article>
-      <article class="flavor reveal tilt" style="--c1:#7c4dff;--c2:#00e5ff">
+      <article class="flavor reveal tilt" style="--c1:#7c4dff;--c2:#6b5cff">
         <div class="flavor-glow"></div>
         <span class="flavor-num">03</span>
-        <div class="flavor-orb">🌌</div>
+        <div class="flavor-orb">🌙</div>
         <h3>BERRY NOCTURNO</h3>
         <p>Frutos rojos para las noches que no terminan. Zero azúcar.</p>
         <ul class="tags"><li>Frutos rojos</li><li>Zero azúcar</li></ul>
@@ -185,7 +176,7 @@
   </section>
 
   <footer class="footer">
-    <div class="footer-brand">NACHO<b>ENERGY</b></div>
+    <div class="footer-brand"><img src="assets/logo.png" alt="Nacho Energy" class="footer-logo" /></div>
     <div class="footer-links">
       <a href="#" aria-label="Instagram">Instagram</a>
       <a href="#" aria-label="TikTok">TikTok</a>
