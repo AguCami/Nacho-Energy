@@ -254,6 +254,14 @@ body::after { /* grain */
   box-shadow: 0 0 60px color-mix(in srgb, var(--c1) 70%, transparent), inset -10px -14px 30px rgba(0,0,0,.4);
   animation: float 4s ease-in-out infinite; transform: translateZ(40px);
 }
+.flavor-img {
+  position: relative; width: 270px; height: 270px; margin: -6px auto 4px; object-fit: cover;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 50%, transparent 72%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 50%, transparent 72%);
+  filter: drop-shadow(0 0 30px color-mix(in srgb, var(--c1) 40%, transparent));
+  animation: float 4s ease-in-out infinite; transition: transform .4s cubic-bezier(.2,.9,.2,1);
+}
+.flavor:hover .flavor-img { transform: scale(1.08) rotate(-3deg); }
 .flavor h3 { position: relative; font-family: var(--display); font-weight: 400; font-size: 36px; line-height: 1; color: var(--c1); }
 .flavor p { position: relative; color: #c3c5cd; margin-top: 12px; line-height: 1.5; flex: 1; }
 .tags { position: relative; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }

@@ -1,6 +1,7 @@
 # Assets de Nacho Energy
 
-- `logo.png` — logo con fondo transparente (recortado de `logo-original.jpg`)
-- `logo-original.jpg` — logo original con fondo blanco
+- `logo.png` — logo con fondo transparente
 - `video.mp4` — video principal (fondo del hero y sección "Video")
 - `poster.jpg` — primer cuadro del video, se muestra mientras carga
+- `sabor-voltaje.jpg`, `sabor-mango.jpg`, `sabor-berry.jpg` — íconos de los sabores (640px)
+- `originales/` — archivos originales en alta resolución (logo con fondo blanco e íconos de sabores)
