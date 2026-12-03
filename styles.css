@@ -237,12 +237,12 @@ body::after { /* grain */
 .corner.br { bottom: 14px; right: 14px; border-left: 0; border-top: 0; }
 
 /* ---------- FLAVORS ---------- */
-.flavor-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.flavor-grid { display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 24px; row-gap: 0; }
 .flavor {
   position: relative; padding: 36px 30px 32px; border-radius: 24px; overflow: hidden;
   background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.01));
   border: 1px solid var(--line); transform-style: preserve-3d; transition: transform .15s ease-out, border-color .3s;
-  min-height: 420px; display: flex; flex-direction: column;
+  display: grid; grid-row: span 5; grid-template-rows: subgrid; align-content: start;
 }
 .flavor:hover { border-color: var(--c1); }
 .flavor-glow { position: absolute; inset: -40%; background: radial-gradient(circle at var(--mx,50%) var(--my,30%), color-mix(in srgb, var(--c1) 45%, transparent), transparent 45%); opacity: .5; transition: opacity .3s; pointer-events: none; }
@@ -262,10 +262,10 @@ body::after { /* grain */
   animation: float 4s ease-in-out infinite; transition: transform .4s cubic-bezier(.2,.9,.2,1);
 }
 .flavor:hover .flavor-img { transform: scale(1.08) rotate(-3deg); }
-.flavor h3 { position: relative; font-family: var(--display); font-weight: 400; font-size: 36px; line-height: 1; color: var(--c1); }
-.flavor p { position: relative; color: #c3c5cd; margin-top: 12px; line-height: 1.5; flex: 1; }
-.tags { position: relative; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
-.tags li { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; padding: 6px 12px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--c1) 50%, transparent); color: var(--c1); }
+.flavor h3 { position: relative; font-family: var(--display); font-weight: 400; font-size: clamp(28px, 2.6vw, 36px); line-height: 1; color: var(--c1); align-self: end; }
+.flavor p { position: relative; color: #c3c5cd; margin-top: 12px; line-height: 1.5; }
+.tags { position: relative; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; align-content: start; }
+.tags li { white-space: nowrap; font-size: 12px; text-transform: uppercase; letter-spacing: .1em; padding: 6px 12px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--c1) 50%, transparent); color: var(--c1); }
 
 /* ---------- POWER ---------- */
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -322,6 +322,7 @@ body::after { /* grain */
   .ring.r1 { width: 300px; height: 300px; } .ring.r2 { width: 380px; height: 380px; } .ring.r3 { width: 220px; height: 220px; }
   .can-glow { width: 280px; height: 280px; }
   .flavor-grid, .features { grid-template-columns: 1fr; }
+  .flavor + .flavor { margin-top: 24px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .stat:nth-child(2) { border-right: 0; }
   .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
