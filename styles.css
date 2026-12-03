@@ -201,6 +201,7 @@ body::after { /* grain */
 .marquee { position: relative; z-index: 2; background: linear-gradient(90deg, #f2b84b, #2ee6f2 50%, #f2b84b); color: #05060d; overflow: hidden; transform: rotate(-2deg) scale(1.05); margin: 20px 0; box-shadow: 0 0 60px rgba(46,230,242,.4); }
 .marquee-track { display: flex; width: max-content; animation: marquee 22s linear infinite; }
 .marquee span { font-family: var(--display); font-size: clamp(28px, 4vw, 52px); padding: 14px 0; white-space: nowrap; }
+.marquee-bolt { display: inline-block; height: 1.05em; width: auto; vertical-align: -.14em; margin: 0 .2em; filter: drop-shadow(0 2px 3px rgba(0,0,0,.5)); }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ---------- SECTIONS ---------- */
